@@ -1,0 +1,94 @@
+footer {
+  background: #1c1c1c;
+  color: #fff;
+  margin-top: 80px;
+}
+
+.perks {
+  border-bottom: 1px solid #555;
+  padding: 25px 0;
+}
+
+.perks .col-md-4 {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+}
+
+.perks svg {
+  color: #d9ff35;
+  font-size: 24px;
+}
+
+.perks b,
+.perks span {
+  display: block;
+}
+
+.perks span,
+footer p {
+  color: #aaa;
+  font-size: 13px;
+  margin: 3px 0;
+}
+
+.footer-main {
+  padding: 45px 0;
+}
+
+.footer-main .brand {
+  color: #fff;
+  display: inline-block;
+  margin-bottom: 17px;
+}
+
+.footer-main b {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.footer-main a:not(.brand) {
+  color: #aaa;
+  display: block;
+  font-size: 13px;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.newsletter {
+  display: flex;
+  margin-top: 15px;
+}
+
+.newsletter input {
+  background: #fff;
+  border: 0;
+  font-size: 12px;
+  padding: 11px;
+  width: 100%;
+}
+
+.newsletter button {
+  background: #d9ff35;
+  border: 0;
+  font-size: 11px;
+  font-weight: 900;
+  padding: 0 14px;
+}
+
+.copyright {
+  border-top: 1px solid #555;
+  color: #999;
+  font-size: 11px;
+  padding: 15px 0;
+}
+
+@media (max-width: 767px) {
+  .footer-main .col-6 {
+    margin-top: 30px;
+  }
+
+  .perks .col-md-4 {
+    padding-left: 12px;
+  }
+}

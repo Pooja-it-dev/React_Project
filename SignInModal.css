@@ -1,0 +1,87 @@
+.signin-overlay {
+  background: #0008;
+  display: grid;
+  inset: 0;
+  padding: 20px;
+  place-items: center;
+  position: fixed;
+  z-index: 100;
+}
+
+.signin-dialog {
+  background: #fff;
+  box-shadow: 0 12px 45px #0004;
+  padding: 38px 32px 32px;
+  position: relative;
+  width: min(440px, 100%);
+}
+
+.signin-close {
+  background: transparent;
+  border: 0;
+  font-size: 20px;
+  position: absolute;
+  right: 14px;
+  top: 12px;
+}
+
+.signin-kicker {
+  color: #e75f72 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.13em !important;
+  margin: 0 0 8px !important;
+}
+
+.signin-dialog h2 {
+  font-size: 31px;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  margin: 0 0 9px;
+}
+
+.signin-dialog p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.signin-dialog label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.phone-input {
+  align-items: center;
+  border: 1px solid #ddd;
+  display: flex;
+  margin-top: 7px;
+}
+
+.phone-input span {
+  border-right: 1px solid #ddd;
+  font-size: 14px;
+  padding: 12px;
+}
+
+.phone-input input {
+  border: 0;
+  font-size: 14px;
+  outline: 0;
+  padding: 12px;
+  width: 100%;
+}
+
+.continue-btn {
+  background: #202020;
+  border: 0;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-top: 20px;
+  padding: 14px;
+  text-transform: uppercase;
+  width: 100%;
+}

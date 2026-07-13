@@ -1,0 +1,3 @@
+import { Link } from "react-router-dom";
+import kids from "../../assets/kids.jpeg";
+export default function CampaignSection() { return <section className="campaign-section"><div className="container-xxl campaign-grid"><div className="campaign-copy"><p className="eyebrow">CHARACTER MODE: ON</p><h2>Play is always<br /><em>in style.</em></h2><p>Let their imagination lead the way with bright, playful new arrivals.</p><Link to="/kids" className="shop-button">SHOP KIDS</Link></div><div className="campaign-visual"><img src={kids} alt="Kids fashion" /><div className="sticker">BIG<br /><span>FUN</span></div></div></div></section>; }

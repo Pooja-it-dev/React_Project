@@ -1,0 +1,50 @@
+.payment-card {
+  background: #f4f4f2;
+  padding: 28px;
+}
+
+.payment-card h2 {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.payment-card p:not(.eyebrow) {
+  color: #555;
+  font-size: 14px;
+}
+
+.demo-qr {
+  align-items: center;
+  background: repeating-conic-gradient(#222 0 25%, #fff 0 50%) 50% / 22px 22px;
+  display: flex;
+  height: 160px;
+  justify-content: center;
+  margin: 22px auto;
+  width: 160px;
+}
+
+.demo-qr span {
+  background: #e75f72;
+  color: #fff;
+  font-size: 34px;
+  font-weight: 900;
+  padding: 16px 22px;
+}
+
+.payment-card strong {
+  display: block;
+  text-align: center;
+}
+
+.payment-card button {
+  background: #202020;
+  border: 0;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-top: 20px;
+  padding: 13px;
+  width: 100%;
+}
